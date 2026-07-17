@@ -1,0 +1,13 @@
+# Secrets and environment variables
+.env
+*.env
+secrets/
+
+# Application data
+appdata/
+config/
+cache/
+
+# Local files
+*.log
+.DS_Store
